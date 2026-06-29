@@ -1,0 +1,65 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background:#fff;
+}
+
+form{
+    width:520px;
+    margin:30px auto;
+}
+
+fieldset{
+    border:1px solid #bbb;
+    margin-bottom:10px;
+    padding:10px;
+}
+
+legend{
+    font-size:13px;
+}
+
+.row{
+    display:flex;
+    align-items:flex-start;
+    margin:8px 0;
+}
+
+.row label:first-child{
+    width:110px;
+    font-size:13px;
+}
+
+input[type=text],
+input[type=number],
+input[type=email],
+select{
+    width:120px;
+    padding:3px;
+}
+
+textarea{
+    width:400px;
+    resize:none;
+}
+
+.inline{
+    margin-right:10px;
+    font-size:13px;
+}
+
+.button{
+    text-align:right;
+}
+
+input[type=submit]{
+    background:blue;
+    color:white;
+    border:none;
+    padding:8px 16px;
+    border-radius:4px;
+    cursor:pointer;
+}
+
+input[type=submit]:hover{
+    background:darkblue;
+}

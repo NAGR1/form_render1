@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Form Render</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<form action="https://teach-backend-fawn.vercel.app/api/product"
+      method="POST"
+      enctype="multipart/form-data">
+
+    <fieldset>
+        <legend>General Info</legend>
+
+        <div class="row">
+            <label>Item Name</label>
+            <input type="text" name="itemName" value="Laptop">
+        </div>
+
+        <div class="row">
+            <label>Description</label>
+            <textarea name="itemDescription" rows="6">Gaming laptop with RTX graphics.</textarea>
+        </div>
+
+        <div class="row">
+            <label>Category</label>
+            <select name="category">
+                <option selected>notSpecified</option>
+                <option>consumption</option>
+                <option>household</option>
+                <option>electronic</option>
+                <option>gadget</option>
+            </select>
+        </div>
+
+    </fieldset>
+
+    <fieldset>
+        <legend>Misc.</legend>
+
+        <div class="row">
+            <label>Inventory Amount</label>
+            <input type="number" name="inventoryAmount" value="20">
+        </div>
+
+        <div class="row">
+            <label>List Price</label>
+            <input type="number" name="listPrice" value="1500">
+        </div>
+
+        <div class="row">
+            <label>Available Stores</label>
+
+            <label class="inline">
+                <input type="checkbox" name="availableStore[]" value="Bangkok" checked>
+                Bangkok
+            </label>
+
+            <label class="inline">
+                <input type="checkbox" name="availableStore[]" value="Pattaya">
+                Pattaya
+            </label>
+
+            <label class="inline">
+                <input type="checkbox" name="availableStore[]" value="Phuket">
+                Phuket
+            </label>
+        </div>
+
+        <div class="row">
+            <label>Status</label>
+
+            <label class="inline">
+                <input type="radio" name="status" value="Active" checked>
+                Active
+            </label>
+
+            <label class="inline">
+                <input type="radio" name="status" value="Inactive">
+                Inactive
+            </label>
+        </div>
+
+    </fieldset>
+
+    <fieldset>
+        <legend>Staff</legend>
+
+        <div class="row">
+            <label>Staff Email</label>
+            <input
+                type="email"
+                name="staffEmail"
+                value="6726045@au.edu"
+                required>
+        </div>
+
+    </fieldset>
+
+    <div class="button">
+        <input type="submit" value="Submit Form">
+    </div>
+
+</form>
+
+</body>
+</html>
